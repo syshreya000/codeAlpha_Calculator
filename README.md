@@ -1,2 +1,16 @@
-# codeAlpha_Calculator
-Developed a stylish and responsive calculator using HTML, CSS, and JavaScript. It performs all basic arithmetic operations, supports keyboard input, percentage calculations, clear and delete functions, and features a modern glassmorphism design optimized for all screen sizes.
+# Modern Calculator
+
+A responsive calculator built using HTML, CSS, and JavaScript.
+
+## Features
+- Addition, subtraction, multiplication, and division
+- Percentage calculations
+- Clear and backspace buttons
+- Keyboard support
+- Modern glassmorphism UI
+- Responsive design for mobile and desktop
+
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
